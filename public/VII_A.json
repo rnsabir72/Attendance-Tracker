@@ -1,0 +1,425 @@
+[
+   {
+    "Roll No": "01",
+    "GR No": "14990",
+    "Name": "MUHAMMAD HAMZA ATTARI",
+    "Father Name": "MUHAMMAD YAQOOB ATTARI",
+    "Class": "VII",
+    "Section": "A",
+    "Status": "Present"
+  },
+  {
+    "Roll No": "02",
+    "GR No": "15175",
+    "Name": "JUNAID HUSSAIN",
+    "Father Name": "ADNAN HUSSAIN",
+    "Class": "VII",
+    "Section": "A",
+    "Status": "Present"
+  },
+  {
+    "Roll No": "03",
+    "GR No": "15177",
+    "Name": "QATMEER RAZA",
+    "Father Name": "MUHAMMAD ALI",
+    "Class": "VII",
+    "Section": "A",
+    "Status": "Present"
+  },
+  {
+    "Roll No": "04",
+    "GR No": "15179",
+    "Name": "KHURRAM AHMED",
+    "Father Name": "SAGHIR AHMED",
+    "Class": "VII",
+    "Section": "A",
+    "Status": "Present"
+  },
+  {
+    "Roll No": "05",
+    "GR No": "15224",
+    "Name": "MUHAMMAD TAHA",
+    "Father Name": "MUHAMMAD KHURRAM",
+    "Class": "VII",
+    "Section": "A",
+    "Status": "Present"
+  },
+  {
+    "Roll No": "06",
+    "GR No": "15431",
+    "Name": "MUHAMMAD AFFAN",
+    "Father Name": "MUHAMMAD IMRAN",
+    "Class": "VII",
+    "Section": "A",
+    "Status": "Present"
+  },
+  {
+    "Roll No": "07",
+    "GR No": "15440",
+    "Name": "MUHAMMAD KAIF HUSSAIN\nBABAR",
+    "Father Name": "BABAR HUSSAIN",
+    "Class": "VII",
+    "Section": "A",
+    "Status": "Present"
+  },
+  {
+    "Roll No": "08",
+    "GR No": "15441",
+    "Name": "ANSHAL KHAN",
+    "Father Name": "SHERAZ KHAN",
+    "Class": "VII",
+    "Section": "A",
+    "Status": "Present"
+  },
+  {
+    "Roll No": "09",
+    "GR No": "15457",
+    "Name": "AMAN ULLAH",
+    "Father Name": "MUHAMMAD ARMAN",
+    "Class": "VII",
+    "Section": "A",
+    "Status": "Present"
+  },
+  {
+    "Roll No": "10",
+    "GR No": "15458",
+    "Name": "MUHAMMAD USMAN",
+    "Father Name": "MUHAMMAD AMIR",
+    "Class": "VII",
+    "Section": "A",
+    "Status": "Present"
+  },
+  {
+    "Roll No": "11",
+    "GR No": "15459",
+    "Name": "MUHAMMAD SAAD",
+    "Father Name": "MUHAMMAD ALI",
+    "Class": "VII",
+    "Section": "A",
+    "Status": "Present"
+  },
+  {
+    "Roll No": "12",
+    "GR No": "15460",
+    "Name": "MUHAMMAD RAHEEM",
+    "Father Name": "ABID MEHMOOD",
+    "Class": "VII",
+    "Section": "A",
+    "Status": "Present"
+  },
+  {
+    "Roll No": "13",
+    "GR No": "15463",
+    "Name": "MUHAMMAD ARHAM",
+    "Father Name": "MUHAMMAD AKRAM",
+    "Class": "VII",
+    "Section": "A",
+    "Status": "Present"
+  },
+  {
+    "Roll No": "14",
+    "GR No": "15464",
+    "Name": "FAIZAN KHAN",
+    "Father Name": "SULTAN KHAN MIRANI",
+    "Class": "VII",
+    "Section": "A",
+    "Status": "Present"
+  },
+  {
+    "Roll No": "15",
+    "GR No": "15466",
+    "Name": "ABDUL AHAD",
+    "Father Name": "ABID ALI",
+    "Class": "VII",
+    "Section": "A",
+    "Status": "Present"
+  },
+  {
+    "Roll No": "16",
+    "GR No": "15467",
+    "Name": "SYED ARHAM ALI",
+    "Father Name": "SYED AMEEN ALI",
+    "Class": "VII",
+    "Section": "A",
+    "Status": "Present"
+  },
+  {
+    "Roll No": "17",
+    "GR No": "15470",
+    "Name": "ZAID",
+    "Father Name": "ABDUL REHMAN",
+    "Class": "VII",
+    "Section": "A",
+    "Status": "Present"
+  },
+  {
+    "Roll No": "18",
+    "GR No": "15471",
+    "Name": "MUHAMMAD ABRAR",
+    "Father Name": "MUZAMMIL AHMED",
+    "Class": "VII",
+    "Section": "A",
+    "Status": "Present"
+  },
+  {
+    "Roll No": "19",
+    "GR No": "15472",
+    "Name": "AYAAN RASOOL",
+    "Father Name": "REHMAN RASOOL",
+    "Class": "VII",
+    "Section": "A",
+    "Status": "Present"
+  },
+  {
+    "Roll No": "20",
+    "GR No": "15473",
+    "Name": "MUHAMMAD AYAN",
+    "Father Name": "ASIF",
+    "Class": "VII",
+    "Section": "A",
+    "Status": "Present"
+  },
+  {
+    "Roll No": "21",
+    "GR No": "15474",
+    "Name": "ALI HASSAN",
+    "Father Name": "MUHAMMAD WASEEM QURESHI",
+    "Class": "VII",
+    "Section": "A",
+    "Status": "Present"
+  },
+  {
+    "Roll No": "22",
+    "GR No": "15475",
+    "Name": "AYAN",
+    "Father Name": "MUHAMMAD SHAHZAD KHAN",
+    "Class": "VII",
+    "Section": "A",
+    "Status": "Present"
+  },
+  {
+    "Roll No": "23",
+    "GR No": "15476",
+    "Name": "MUHAMMAD HUSSAIN",
+    "Father Name": "MALIK MUHAMMAD QASIM",
+    "Class": "VII",
+    "Section": "A",
+    "Status": "Present"
+  },
+  {
+    "Roll No": "24",
+    "GR No": "15477",
+    "Name": "MUHAMMAD TAHA",
+    "Father Name": "SIRAJ UL HAQ",
+    "Class": "VII",
+    "Section": "A",
+    "Status": "Present"
+  },
+  {
+    "Roll No": "25",
+    "GR No": "15478",
+    "Name": "AALIYAN AHMED",
+    "Father Name": "IFTIKHAR AHMED",
+    "Class": "VII",
+    "Section": "A",
+    "Status": "Present"
+  },
+  {
+    "Roll No": "26",
+    "GR No": "15480",
+    "Name": "ABDUL MOEEZ (Repeater)",
+    "Father Name": "SALMAN",
+    "Class": "VII",
+    "Section": "A",
+    "Status": "Present"
+  },
+  {
+    "Roll No": "27",
+    "GR No": "15512",
+    "Name": "MUHAMMAD AYAN",
+    "Father Name": "MUHAMMAD RASHID",
+    "Class": "VII",
+    "Section": "A",
+    "Status": "Present"
+  },
+  {
+    "Roll No": "28",
+    "GR No": "15513",
+    "Name": "MUJTABA KHAN",
+    "Father Name": "KHALIL KHAN",
+    "Class": "VII",
+    "Section": "A",
+    "Status": "Present"
+  },
+  {
+    "Roll No": "29",
+    "GR No": "15514",
+    "Name": "AHMED RAZA KHAN",
+    "Father Name": "AAMIR KHAN",
+    "Class": "VII",
+    "Section": "A",
+    "Status": "Present"
+  },
+  {
+    "Roll No": "30",
+    "GR No": "15515",
+    "Name": "MUHAMMAD DANIYAL",
+    "Father Name": "MUHAMMAD KALEEM",
+    "Class": "VII",
+    "Section": "A",
+    "Status": "Present"
+  },
+  {
+    "Roll No": "31",
+    "GR No": "15516",
+    "Name": "MUHAMMAD HUNAIN AHMED",
+    "Father Name": "KAMRAN",
+    "Class": "VII",
+    "Section": "A",
+    "Status": "Present"
+  },
+  {
+    "Roll No": "32",
+    "GR No": "15543",
+    "Name": "ABDULLAH",
+    "Father Name": "MUHAMMAD WASEEM",
+    "Class": "VII",
+    "Section": "A",
+    "Status": "Present"
+  },
+  {
+    "Roll No": "33",
+    "GR No": "15558",
+    "Name": "SHAHMEER RAZA",
+    "Father Name": "MUHAMMAD ALI",
+    "Class": "VII",
+    "Section": "A",
+    "Status": "Present"
+  },
+  {
+    "Roll No": "34",
+    "GR No": "15578",
+    "Name": "MUDASSIR AHMED",
+    "Father Name": "SHAMS UDDIN",
+    "Class": "VII",
+    "Section": "A",
+    "Status": "Present"
+  },
+  {
+    "Roll No": "35",
+    "GR No": "15579",
+    "Name": "MUHAMMAD TAYYAB",
+    "Father Name": "MUHAMMAD JAMAL UDDIN",
+    "Class": "VII",
+    "Section": "A",
+    "Status": "Present"
+  },
+  {
+    "Roll No": "36",
+    "GR No": "15597",
+    "Name": "REHAN",
+    "Father Name": "MUHAMMAD SALEEM",
+    "Class": "VII",
+    "Section": "A",
+    "Status": "Present"
+  },
+  {
+    "Roll No": "37",
+    "GR No": "15598",
+    "Name": "MUHAMMAD SHAYAN",
+    "Father Name": "NASIR AHMED",
+    "Class": "VII",
+    "Section": "A",
+    "Status": "Present"
+  },
+  {
+    "Roll No": "38",
+    "GR No": "15670",
+    "Name": "MUHAMMAD SUDAIS",
+    "Father Name": "HUZOOR BAKHSH",
+    "Class": "VII",
+    "Section": "A",
+    "Status": "Present"
+  },
+  {
+    "Roll No": "39",
+    "GR No": "15671",
+    "Name": "ANIQ ALAM SIDDIQUI",
+    "Father Name": "IMTIAZ ALAM",
+    "Class": "VII",
+    "Section": "A",
+    "Status": "Present"
+  },
+  {
+    "Roll No": "40",
+    "GR No": "15686",
+    "Name": "SHOAIB",
+    "Father Name": "MUHAMMAD KASHIF ASLAM",
+    "Class": "VII",
+    "Section": "A",
+    "Status": "Present"
+  },
+  {
+    "Roll No": "41",
+    "GR No": "15696",
+    "Name": "ALIYAN AHMED",
+    "Father Name": "AZEEM AHMED",
+    "Class": "VII",
+    "Section": "A",
+    "Status": "Present"
+  },
+  {
+    "Roll No": "42",
+    "GR No": "15707",
+    "Name": "MUHAMMAD SAIM RAZA",
+    "Father Name": "MUHAMMAD ADNAN",
+    "Class": "VII",
+    "Section": "A",
+    "Status": "Present"
+  },
+  {
+    "Roll No": "43",
+    "GR No": "15710",
+    "Name": "SYED USMAN SHAH",
+    "Father Name": "SYED DANIYAL AHMED",
+    "Class": "VII",
+    "Section": "A",
+    "Status": "Present"
+  },
+  {
+    "Roll No": "44",
+    "GR No": "15739",
+    "Name": "MESHAM ABBAS",
+    "Father Name": "WASEEM ABBAS MUGHAL",
+    "Class": "VII",
+    "Section": "A",
+    "Status": "Present"
+  },
+  {
+    "Roll No": "45",
+    "GR No": "15742",
+    "Name": "MUHAMMAD HASNAIN",
+    "Father Name": "NAEEM ALI",
+    "Class": "VII",
+    "Section": "A",
+    "Status": "Present"
+  },
+  {
+    "Roll No": "46",
+    "GR No": "15745",
+    "Name": "MUHAMMAD YOUNUS",
+    "Father Name": "MUHAMMAD NAEEM",
+    "Class": "VII",
+    "Section": "A",
+    "Status": "Present"
+  },
+  {
+    "Roll No": "47",
+    "GR No": "15782",
+    "Name": "ANAS NOOR",
+    "Father Name": "NOOR AKBAR",
+    "Class": "VII",
+    "Section": "A",
+    "Status": "Present"
+  }
+]

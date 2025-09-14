@@ -1,0 +1,389 @@
+[
+    {
+    "Roll No": "01",
+    "GR No": "15271",
+    "Name": "MINHAJ",
+    "Father Name": "SALEEM UDDIN",
+    "Class": "VIII",
+    "Section": "B",
+    "Status": "Present"
+  },
+  {
+    "Roll No": "02",
+    "GR No": "15018",
+    "Name": "AYAN",
+    "Father Name": "MUHAMMAD SHAHID QADRI",
+    "Class": "VIII",
+    "Section": "B",
+    "Status": "Present"
+  },
+  {
+    "Roll No": "03",
+    "GR No": "15194",
+    "Name": "AZLAN ALI",
+    "Father Name": "IRFAN ALI",
+    "Class": "VIII",
+    "Section": "B",
+    "Status": "Present"
+  },
+  {
+    "Roll No": "04",
+    "GR No": "15225",
+    "Name": "RAO MUHAMMAD UMAR",
+    "Father Name": "RAO MUHAMMAD IQBAL",
+    "Class": "VIII",
+    "Section": "B",
+    "Status": "Present"
+  },
+  {
+    "Roll No": "05",
+    "GR No": "15227",
+    "Name": "DANIYAL SIDDIQUI",
+    "Father Name": "NADEEM UDDIN",
+    "Class": "VIII",
+    "Section": "B",
+    "Status": "Present"
+  },
+  {
+    "Roll No": "06",
+    "GR No": "15228",
+    "Name": "MUHAMMAD MUBASHIR",
+    "Father Name": "SHAHZAD",
+    "Class": "VIII",
+    "Section": "B",
+    "Status": "Present"
+  },
+  {
+    "Roll No": "07",
+    "GR No": "15229",
+    "Name": "MUHAMMAD MUZAMMIL",
+    "Father Name": "SHAHZAD",
+    "Class": "VIII",
+    "Section": "B",
+    "Status": "Present"
+  },
+  {
+    "Roll No": "08",
+    "GR No": "15242",
+    "Name": "MUHAMMAD ALIYAN",
+    "Father Name": "ADNAN",
+    "Class": "VIII",
+    "Section": "B",
+    "Status": "Present"
+  },
+  {
+    "Roll No": "09",
+    "GR No": "15243",
+    "Name": "AHMED RAZA",
+    "Father Name": "MUHAMMAD SAJID KHAN",
+    "Class": "VIII",
+    "Section": "B",
+    "Status": "Present"
+  },
+  {
+    "Roll No": "10",
+    "GR No": "15244",
+    "Name": "AYAN LODHI",
+    "Father Name": "HASHIM",
+    "Class": "VIII",
+    "Section": "B",
+    "Status": "Present"
+  },
+  {
+    "Roll No": "11",
+    "GR No": "15245",
+    "Name": "TAYYAB",
+    "Father Name": "SARFARAZ AHMED",
+    "Class": "VIII",
+    "Section": "B",
+    "Status": "Present"
+  },
+  {
+    "Roll No": "12",
+    "GR No": "15247",
+    "Name": "AHMER KHAN",
+    "Father Name": "MUHAMMAD MAIRAJ KHAN",
+    "Class": "VIII",
+    "Section": "B",
+    "Status": "Present"
+  },
+  {
+    "Roll No": "13",
+    "GR No": "15248",
+    "Name": "MUHAMMAD USAID",
+    "Father Name": "MUHAMMAD MANZOOR",
+    "Class": "VIII",
+    "Section": "B",
+    "Status": "Present"
+  },
+  {
+    "Roll No": "14",
+    "GR No": "15268",
+    "Name": "MOIN SHAH",
+    "Father Name": "MUHAMMAD SHAH",
+    "Class": "VIII",
+    "Section": "B",
+    "Status": "Present"
+  },
+  {
+    "Roll No": "15",
+    "GR No": "15269",
+    "Name": "MUHAMMAD ARIYAN",
+    "Father Name": "MUHAMMAD MOHSIN",
+    "Class": "VIII",
+    "Section": "B",
+    "Status": "Present"
+  },
+  {
+    "Roll No": "16",
+    "GR No": "15270",
+    "Name": "MUHAMMAD ASAD",
+    "Father Name": "IQBAL HUSSAIN",
+    "Class": "VIII",
+    "Section": "B",
+    "Status": "Present"
+  },
+  {
+    "Roll No": "17",
+    "GR No": "15283",
+    "Name": "DANIYAL NADEEM",
+    "Father Name": "NADEEM AHMED",
+    "Class": "VIII",
+    "Section": "B",
+    "Status": "Present"
+  },
+  {
+    "Roll No": "18",
+    "GR No": "15284",
+    "Name": "MUHAMMAD FAISAL",
+    "Father Name": "NOOR MUHAMMAD",
+    "Class": "VIII",
+    "Section": "B",
+    "Status": "Present"
+  },
+  {
+    "Roll No": "19",
+    "GR No": "15292",
+    "Name": "SABAHAT HUSSAIN",
+    "Father Name": "MUHAMMAD AKRAM HUSSAIN",
+    "Class": "VIII",
+    "Section": "B",
+    "Status": "Present"
+  },
+  {
+    "Roll No": "20",
+    "GR No": "15293",
+    "Name": "SYED UMAR ALVI",
+    "Father Name": "WAQAR ALVI",
+    "Class": "VIII",
+    "Section": "B",
+    "Status": "Present"
+  },
+  {
+    "Roll No": "21",
+    "GR No": "15335",
+    "Name": "ABDUL MOID",
+    "Father Name": "IMRAN KHAN",
+    "Class": "VIII",
+    "Section": "B",
+    "Status": "Present"
+  },
+  {
+    "Roll No": "22",
+    "GR No": "15336",
+    "Name": "MUHAMMAD MOIZ ALI",
+    "Father Name": "SHAFAAT ALI",
+    "Class": "VIII",
+    "Section": "B",
+    "Status": "Present"
+  },
+  {
+    "Roll No": "23",
+    "GR No": "15360",
+    "Name": "MUHAMMAD FAIZAN",
+    "Father Name": "NASEER AHMED",
+    "Class": "VIII",
+    "Section": "B",
+    "Status": "Present"
+  },
+  {
+    "Roll No": "24",
+    "GR No": "15406",
+    "Name": "ILYAS",
+    "Father Name": "QURBAN ALI CHANDIO",
+    "Class": "VIII",
+    "Section": "B",
+    "Status": "Present"
+  },
+  {
+    "Roll No": "25",
+    "GR No": "15442",
+    "Name": "MUHAMMAD UZAIR",
+    "Father Name": "MUHAMMAD NAFEES",
+    "Class": "VIII",
+    "Section": "B",
+    "Status": "Present"
+  },
+  {
+    "Roll No": "26",
+    "GR No": "15544",
+    "Name": "ABDUL WASAY SALEEM",
+    "Father Name": "MUHAMMAD SALEEM",
+    "Class": "VIII",
+    "Section": "B",
+    "Status": "Present"
+  },
+  {
+    "Roll No": "27",
+    "GR No": "15548",
+    "Name": "ABDUL HADI",
+    "Father Name": "SULTAN MEHMOOD",
+    "Class": "VIII",
+    "Section": "B",
+    "Status": "Present"
+  },
+  {
+    "Roll No": "28",
+    "GR No": "15560",
+    "Name": "MUHAMMAD AYAN",
+    "Father Name": "YMUHAMMAD YOUSUF",
+    "Class": "VIII",
+    "Section": "B",
+    "Status": "Present"
+  },
+  {
+    "Roll No": "29",
+    "GR No": "15602",
+    "Name": "ABDUL SAMI",
+    "Father Name": "MUHAMMAD SALEEM SAJID",
+    "Class": "VIII",
+    "Section": "B",
+    "Status": "Present"
+  },
+  {
+    "Roll No": "30",
+    "GR No": "15640",
+    "Name": "AHMED RAZA ANSARI",
+    "Father Name": "FAISAL UR REHMAN",
+    "Class": "VIII",
+    "Section": "B",
+    "Status": "Present"
+  },
+  {
+    "Roll No": "31",
+    "GR No": "15641",
+    "Name": "SALMAN",
+    "Father Name": "HAIDER ALI",
+    "Class": "VIII",
+    "Section": "B",
+    "Status": "Present"
+  },
+  {
+    "Roll No": "32",
+    "GR No": "15642",
+    "Name": "SYED HUNAIN AHMED",
+    "Father Name": "SYED RAIS AHMED",
+    "Class": "VIII",
+    "Section": "B",
+    "Status": "Present"
+  },
+  {
+    "Roll No": "33",
+    "GR No": "15643",
+    "Name": "MUHAMMAD AZAN",
+    "Father Name": "TANVEER HUSSAIN",
+    "Class": "VIII",
+    "Section": "B",
+    "Status": "Present"
+  },
+  {
+    "Roll No": "34",
+    "GR No": "15653",
+    "Name": "MUHAMMAD UMAR KHAN",
+    "Father Name": "MUHAMMAD IMRAN KHAN",
+    "Class": "VIII",
+    "Section": "B",
+    "Status": "Present"
+  },
+  {
+    "Roll No": "35",
+    "GR No": "15654",
+    "Name": "MUHAMMAD AYAN",
+    "Father Name": "MUHAMMAD ADNAN",
+    "Class": "VIII",
+    "Section": "B",
+    "Status": "Present"
+  },
+  {
+    "Roll No": "36",
+    "GR No": "15721",
+    "Name": "ABDUL RAFAY",
+    "Father Name": "MUHAMMAD DANISH",
+    "Class": "VIII",
+    "Section": "B",
+    "Status": "Present"
+  },
+  {
+    "Roll No": "37",
+    "GR No": "15736",
+    "Name": "MUHAMMAD YASEEN",
+    "Father Name": "MUHAMMAD SAFDAR",
+    "Class": "VIII",
+    "Section": "B",
+    "Status": "Present"
+  },
+  {
+    "Roll No": "38",
+    "GR No": "15741",
+    "Name": "MUHAMMAD AHMED MIFTAH",
+    "Father Name": "MIFTAH SAEED",
+    "Class": "VIII",
+    "Section": "B",
+    "Status": "Present"
+  },
+  {
+    "Roll No": "39",
+    "GR No": "15747",
+    "Name": "ABDULLAH",
+    "Father Name": "ASHRAF KHAN",
+    "Class": "VIII",
+    "Section": "B",
+    "Status": "Present"
+  },
+  {
+    "Roll No": "40",
+    "GR No": "15749",
+    "Name": "MUHAMMAD HASNAIN",
+    "Father Name": "MUHAMMAD JAVEED KHAN",
+    "Class": "VIII",
+    "Section": "B",
+    "Status": "Present"
+  },
+  {
+    "Roll No": "41",
+    "GR No": "15751",
+    "Name": "SHAKEEL AHMED",
+    "Father Name": "RIAZ ALI UNAR",
+    "Class": "VIII",
+    "Section": "B",
+    "Status": "Present"
+  },
+  {
+    "Roll No": "42",
+    "GR No": "15753",
+    "Name": "MUHAMMAD HAMDAN",
+    "Father Name": "MUHAMMAD TARIQ",
+    "Class": "VIII",
+    "Section": "B",
+    "Status": "Present"
+  },
+  {
+    "Roll No": "43",
+    "GR No": "15779",
+    "Name": "HARIS MERAJ",
+    "Father Name": "IKHTIYAR AHMED",
+    "Class": "VIII",
+    "Section": "B",
+    "Status": "Present"
+  }
+]

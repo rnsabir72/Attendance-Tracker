@@ -1,0 +1,394 @@
+/* Global styles */
+body {
+  font-family: 'Arial', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f4f7fc;
+  color: #333;
+}
+
+.container {
+  padding: 20px;
+}
+
+/* Navbar styles */
+.navbar {
+  background-color: #4CAF50;
+  padding: 15px;
+  color: white;
+  text-align: center;
+}
+
+.navbar h2 {
+  margin: 0;
+  font-size: 24px;
+}
+
+.navbar div {
+  margin-top: 10px;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  font-size: 18px;
+  padding: 8px 16px;
+  border-radius: 5px;
+  background-color: #5cb85c;
+  transition: background-color 0.3s ease;
+}
+
+.navbar a:hover {
+  background-color: #45a049;
+}
+
+/* Form and Filter styles */
+select, input[type="text"] {
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+input[type="text"] {
+  width: 200px;
+}
+
+select {
+  margin-right: 20px;
+}
+
+/* Button styles */
+button {
+  padding: 5px 10px;
+  font-size: 14px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button:hover  {
+  background-color: #45a049;
+}
+
+/* Mark Present button styles */
+.mark-present {
+  background-color: #28a745; /* Green */
+  color: white;
+}
+
+/* Mark Absent button styles */
+.mark-absent {
+  background-color: #dc3545; /* Red */
+  color: white;
+}
+
+
+/* Table styles */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  border: 1px solid #ddd;
+}
+
+th, td {
+  padding: 12px;
+  text-align: center;
+  border: 1px solid #ddd;
+}
+
+th {
+  background-color: #f2f2f2;
+  color: #333;
+  font-size: 16px;
+}
+
+tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+tr:hover {
+  background-color: #f1f1f1;
+}
+
+
+/* Status Colors */
+.present {
+  
+  color: green;
+  font-weight: bold;
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+
+.absent {
+ 
+  color: red;
+  font-weight: bold;
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+
+
+/* Summary Section */
+.summary {
+  margin-top: 20px;
+  background-color: #f9f9f9;
+  padding: 20px;
+  border-radius: 5px;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.summary h3 {
+  margin: 0;
+  font-size: 22px;
+}
+
+.summary p {
+  font-size: 16px;
+  margin-top: 5px;
+}
+
+/* Delete button styles */
+
+
+/* Delete button styles */
+.delete-button {
+  background-color: #dc3545; /* Red */
+  color: white;
+  border: none;
+  padding: 5px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+/* Delete button hover effect */
+.delete-button:hover {
+  background-color: #c82333; /* Darker red */
+}
+
+
+/* Main container styles */
+.container {
+  width: 80%;
+  margin: 20px auto;
+  padding: 20px;
+  background-color: #f9f9f9;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Title */
+h1 {
+  text-align: center;
+  color: #2e3b4e;
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+/* Form styles */
+form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* Form input and select styles */
+input,
+select {
+  padding: 10px;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+input[type="text"],
+input[type="number"] {
+  width: 100%;
+}
+
+select {
+  padding: 12px;
+}
+
+/* Submit button */
+button {
+  background-color: #28a745;
+  color: white;
+  border: none;
+  padding: 12px;
+  font-size: 1.2rem;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #218838;
+}
+
+/* Error message styles */
+.error {
+  color: red;
+  font-size: 0.9rem;
+  margin-top: 5px;
+}
+
+/* Add some spacing and alignment */
+label {
+  font-weight: bold;
+  color: #555;
+  margin-bottom: 5px;
+}
+
+form div {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+/* Responsive styling */
+@media (max-width: 768px) {
+  .container {
+    width: 90%;
+  }
+
+  form {
+    grid-template-columns: 1fr;
+  }
+
+  button {
+    width: 100%;
+  }
+}
+
+/* Delete button styles */
+.delete-button {
+  background-color: #dc3545; /* Red background */
+  color: white;
+  border: none;
+  padding: 5px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  font-size: 14px;  /* Optional: Make the text a little smaller */
+}
+
+/* Delete button hover effect */
+.delete-button:hover {
+  background-color: #c82333; /* Darker red */
+}
+
+/* Mark Present button styles (Green) */
+.mark-present {
+  background-color: #28a745; /* Green */
+  color: white;
+  padding: 5px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+  border: none;
+  transition: background-color 0.3s ease;
+}
+
+/* Mark Present button hover effect */
+.mark-present:hover {
+  background-color: #218838; /* Darker green */
+}
+
+/* Mark Absent button styles (Red) */
+.mark-absent {
+  background-color: #dc3545; /* Red */
+  color: white;
+  padding: 5px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+  border: none;
+  transition: background-color 0.3s ease;
+}
+
+/* Mark Absent button hover effect */
+.mark-absent:hover {
+  background-color: #c82333; /* Darker red */
+}
+
+/* General button styles for both Mark Present/Absent and Delete buttons */
+button {
+  padding: 10px 20px;
+  font-size: 16px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  width: 100%; /* Optional: Ensures buttons fill the available width */
+}
+
+/* Mark Present button styles */
+.mark-present {
+  background-color: #28a745; /* Green */
+  color: white;
+  width: 120px; /* Ensure fixed width */
+}
+
+/* Mark Absent button styles */
+.mark-absent {
+  background-color: #dc3545; /* Red */
+  color: white;
+  width: 120px; /* Ensure fixed width */
+}
+
+/* Delete button styles */
+.delete-button {
+  background-color: #dc3545; /* Red */
+  color: white;
+  width: 120px; /* Ensure fixed width */
+  margin-left: 10px; /* Add margin to the left to separate it from the other button */
+}
+
+/* Button hover effects */
+button:hover {
+  opacity: 0.8;
+}
+
+/* Container for export buttons */
+.export-buttons {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+/* Export button styling */
+.export-btn {
+  padding: 6px 8px;   /* decrease button size */
+  font-size: 16px;    /* smaller text */
+  border-radius: 5px;
+  background-color: #0c6627;
+  color: white;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  max-width: 200px;   /* controls width */
+  text-align: center;
+}
+
+.export-btn:hover {
+  background-color: #096b32;
+}
+
+.export-buttons {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+
+
+
